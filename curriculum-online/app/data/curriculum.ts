@@ -139,39 +139,29 @@ export const experiences: Experience[] = [
 export const skills: Skill[] = [
   // Linguagens
   { name: "Python", category: "Tech" },
-  { name: "JavaScript", category: "Tech" },
   { name: "TypeScript", category: "Tech" },
+  { name: "Scikit-learn", category: "Tech" },
+  { name: "SQL", category: "Tech" },
 
   // Frontend
   { name: "React Router", category: "Frontend" },
-  { name: "HTML", category: "Frontend" },
-  { name: "CSS", category: "Frontend" },
-  { name: "Expo (React native - Mobile)", category: "Frontend" },
+  { name: "HTML & CSS", category: "Frontend" },
+  { name: "Expo", category: "Frontend" },
 
   // UI & Styling
-  { name: "Tailwind CSS", category: "UI & Styling" },
+  { name: "Tailwind", category: "UI & Styling" },
   { name: "Bootstrap", category: "UI & Styling" },
   { name: "Material UI", category: "UI & Styling" },
 
   // Backend
-  { name: "Node.js", category: "Backend" },
   { name: "Express.js", category: "Backend" },
   { name: "Flask", category: "Backend" },
   { name: "FastAPI", category: "Backend" },
 
   // APIs & Integrações
-  { name: "REST APIs", category: "APIs & Integrações" },
   { name: "Axios", category: "APIs & Integrações" },
   { name: "WebSocket", category: "APIs & Integrações" },
-
-  // Engenharia de Software
-  { name: "Modular Architecture", category: "Engenharia de Software" },
-  { name: "Multi-tenant SaaS", category: "Engenharia de Software" },
-  {
-    name: "Authentication & Authorization",
-    category: "Engenharia de Software",
-  },
-  { name: "Business Rules", category: "Engenharia de Software" },
+  { name: "CORS", category: "APIs & Integrações" },
 
   // Bancos Relacionais
   { name: "PostgreSQL", category: "Bancos de Dados" },
@@ -187,25 +177,14 @@ export const skills: Skill[] = [
   { name: "Pandas", category: "Data Science & Visualization" },
   { name: "Matplotlib", category: "Data Science & Visualization" },
 
-  // Machine Learning
-  { name: "Scikit-learn", category: "Machine Learning" },
-  { name: "Data Preprocessing", category: "Machine Learning" },
-  { name: "Feature Scaling", category: "Machine Learning" },
-
   // Testes & QA
   { name: "Jest", category: "Test Automation" },
   { name: "Cypress", category: "Test Automation" },
   { name: "Selenium", category: "Test Automation" },
-  { name: "API Testing", category: "QA & Quality" },
-  { name: "End-to-End Testing", category: "QA & Quality" },
-
-  // Automação
-  { name: "PyAutoGUI", category: "Automation" },
 
   // DevOps
   { name: "Git", category: "DevOps" },
   { name: "Docker", category: "DevOps" },
-  { name: "CI/CD", category: "DevOps" },
   { name: "Scrum & Kanban", category: "DevOps" },
 
   // Cloud & Deployment
@@ -217,12 +196,6 @@ export const skills: Skill[] = [
   { name: "Postman", category: "Development Tools" },
   { name: "Figma", category: "Development Tools" },
   { name: "Trello", category: "Development Tools" },
-
-  // IoT & Embedded
-  { name: "Arduino / ESP32", category: "IoT & Embedded" },
-
-  // Desktop
-  { name: "Tkinter", category: "Desktop Development" },
 ];
 
 export const academic: Academic[] = [
